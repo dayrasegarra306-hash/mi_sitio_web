@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f5;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+body.mensaje {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #4b0082;
+  margin-top: 20px;
+}
+
+p {
+  font-size: 1.2em;
+  color: #333;
+  margin: 15px;
+}
+
+img {
+  width: 300px;
+  border-radius: 10px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #4b0082;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+a:hover {
+  background: #6a0dad;
+}
+
+form {
+  margin: 30px auto;
+  width: 400px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+label {
+  font-size: 1.1em;
+  color: #333;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 1.1em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #4b0082;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1em;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6a0dad;
+}
+
+.mensaje-exito, .mensaje-error {
+  font-size: 1.6em;
+  text-align: center;
+  font-weight: bold;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.mensaje-exito {
+  color: green;
+}
+
+.mensaje-error {
+  color: red;
+}
+
+.btn-volver {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #4b0082;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.1em;
+}
+
+.btn-volver:hover {
+  background: #6a0dad;
+}
